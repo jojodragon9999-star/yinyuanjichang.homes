@@ -180,6 +180,24 @@ ${SITE_INDEXABLE ? '  # Production indexable mode' : '  # Development preview sa
 `;
   fs.writeFileSync(path.join(DIST, '.htaccess'), htaccess, 'utf8');
 
+  // 生成 Cloudflare Pages 静态响应头 _headers（与 Apache .htaccess 安全与索引策略保持一致）
+  const cfHeaders = `/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+${SITE_INDEXABLE ? '' : '  X-Robots-Tag: noindex, nofollow\n'}
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=2592000
+`;
+  fs.writeFileSync(path.join(DIST, '_headers'), cfHeaders, 'utf8');
+
+  // 同步镜像一份至项目根目录 dist/，兼容 Cloudflare Pages 默认 Output directory = "dist" 与 VitePress 默认 "docs/.vitepress/dist"
+  const ROOT_DIST = path.join(ROOT, 'dist');
+  fs.rmSync(ROOT_DIST, { recursive: true, force: true });
+  fs.cpSync(DIST, ROOT_DIST, { recursive: true });
+
   // 同步更新 data/content-map.json 与 data/editorial-review.json
   fs.writeFileSync(path.join(DATA_DIR, 'content-map.json'), JSON.stringify(pages, null, 2) + '\n', 'utf8');
   const reviewRows = pages.map((p) => ({

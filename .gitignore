@@ -2,6 +2,7 @@
 node_modules/
 
 # Build & VitePress cache outputs
+dist/
 docs/.vitepress/dist/
 docs/.vitepress/cache/
 
