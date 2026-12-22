@@ -1,0 +1,48 @@
+[
+  {
+    "protocol_id": "vless",
+    "name": "VLESS",
+    "brands_confirmed": [
+      "weifeng",
+      "sogoyun",
+      "ermao",
+      "shenxing"
+    ],
+    "summary": "轻量级无额外加密开销协议，通常搭配 TLS/XTLS 或专线传输。"
+  },
+  {
+    "protocol_id": "vless-reality",
+    "name": "VLESS-Reality",
+    "brands_confirmed": [
+      "yifan"
+    ],
+    "summary": "借助真实目标站点 TLS 指纹特征的抗探测传输方案，减少证书配置依赖。"
+  },
+  {
+    "protocol_id": "trojan",
+    "name": "Trojan",
+    "brands_confirmed": [
+      "weitu",
+      "xingdaomeng",
+      "quanqiu"
+    ],
+    "summary": "将代理流量伪装为标准 HTTPS(TLS) 流量，在专线与中转机场中较为常见。"
+  },
+  {
+    "protocol_id": "shadowsocks",
+    "name": "Shadowsocks",
+    "brands_confirmed": [
+      "yifan",
+      "quanqiu"
+    ],
+    "summary": "经典轻量代理协议，常用于 IEPL/IPLC 内网专线出口以降低加解密损耗。"
+  },
+  {
+    "protocol_id": "hysteria2",
+    "name": "Hysteria 2",
+    "brands_confirmed": [
+      "yifan"
+    ],
+    "summary": "基于 QUIC/UDP 的高速传输协议，弱网丢包环境下吞吐能力较强，但受部分运营商 UDP QoS 影响。"
+  }
+]

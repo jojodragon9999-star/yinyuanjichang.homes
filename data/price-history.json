@@ -1,0 +1,44 @@
+[
+  {
+    "record_id": "ph_20261221_baseline",
+    "date": "2026-12-21",
+    "record_type": "initial_baseline",
+    "brand_id": "all",
+    "brand_name": "全站33家品牌",
+    "plan_id": null,
+    "field": "full_catalog",
+    "old_value": null,
+    "new_value": "33家品牌 / 248条套餐记录",
+    "reason": "首次从最新资料文件（博客站点介绍.txt）完成结构化基线导入。",
+    "source_id": "src_brands_txt_20261221",
+    "is_historical_price_trend": false
+  },
+  {
+    "record_id": "ph_20261221_kexinyun_basic_confirm",
+    "date": "2026-12-21",
+    "record_type": "owner_data_correction",
+    "brand_id": "kexinyun",
+    "brand_name": "可信云",
+    "plan_id": "kexinyun_monthly_02",
+    "field": "price_cny",
+    "old_value": 25,
+    "new_value": 20,
+    "reason": "站长明确确认：可信云基础版 Basic（150GB/月）现行价格为 ¥20/月，全站价格库与测算工具已同步更新。",
+    "source_id": "src_owner_confirm_20261221",
+    "is_historical_price_trend": false
+  },
+  {
+    "record_id": "ph_20261221_kexinyun_node_discrepancy",
+    "date": "2026-12-21",
+    "record_type": "data_discrepancy_logged",
+    "brand_id": "kexinyun",
+    "brand_name": "可信云",
+    "plan_id": null,
+    "field": "node_count",
+    "old_value": "60+ 节点（概括描述）",
+    "new_value": "57 个可辨认地区明细节点（香港20/台湾5/日本10/新加坡10/美国10/马来西亚2）",
+    "reason": "保留资料地区明细记录，实时节点数量以客户端同步为准。",
+    "source_id": "src_brands_txt_20261221",
+    "is_historical_price_trend": false
+  }
+]

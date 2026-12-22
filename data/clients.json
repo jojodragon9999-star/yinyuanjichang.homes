@@ -1,0 +1,196 @@
+[
+  {
+    "client_id": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "os": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "protocols": [
+      "VLESS",
+      "VLESS-Reality",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "基于 Mihomo 内核的开源桌面客户端；仅适用于提供通用订阅链接的机场，不适用于封闭专属客户端机场。"
+  },
+  {
+    "client_id": "mihomo",
+    "name": "Mihomo (Clash.Meta)",
+    "os": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "OpenWrt"
+    ],
+    "protocols": [
+      "VLESS",
+      "VLESS-Reality",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "核心代理内核，被多款 GUI 与软路由插件调用；需机场下发标准订阅。"
+  },
+  {
+    "client_id": "v2rayn",
+    "name": "v2rayN",
+    "os": [
+      "Windows",
+      "Linux"
+    ],
+    "protocols": [
+      "VLESS",
+      "VLESS-Reality",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "Windows 常用开源客户端，支持 Xray 与 sing-box 内核切换。"
+  },
+  {
+    "client_id": "v2rayng",
+    "name": "v2rayNG",
+    "os": [
+      "Android"
+    ],
+    "protocols": [
+      "VLESS",
+      "VLESS-Reality",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "Android 主流开源客户端，支持订阅链接与单节点导入。"
+  },
+  {
+    "client_id": "shadowrocket",
+    "name": "Shadowrocket（小火箭）",
+    "os": [
+      "iOS",
+      "iPadOS"
+    ],
+    "protocols": [
+      "VLESS",
+      "VLESS-Reality",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "iOS 端需非中国大陆区 Apple ID 付费购买（约 $2.99）；需机场提供标准订阅。"
+  },
+  {
+    "client_id": "stash",
+    "name": "Stash",
+    "os": [
+      "iOS",
+      "iPadOS",
+      "macOS"
+    ],
+    "protocols": [
+      "VLESS",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "兼容 Clash 规则语法的苹果生态付费客户端。"
+  },
+  {
+    "client_id": "sing-box",
+    "name": "sing-box",
+    "os": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "iOS",
+      "Android"
+    ],
+    "protocols": [
+      "VLESS",
+      "VLESS-Reality",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "新一代多协议统一内核，适合进阶分流与软路由用户。"
+  },
+  {
+    "client_id": "hiddify",
+    "name": "Hiddify",
+    "os": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "iOS",
+      "Android"
+    ],
+    "protocols": [
+      "VLESS",
+      "VLESS-Reality",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "跨平台开源客户端，界面简洁，适合新手导入标准订阅。"
+  },
+  {
+    "client_id": "karing",
+    "name": "Karing",
+    "os": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "protocols": [
+      "VLESS",
+      "VLESS-Reality",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "基于 sing-box 的轻量跨平台客户端。"
+  },
+  {
+    "client_id": "openclash",
+    "name": "OpenClash",
+    "os": [
+      "OpenWrt"
+    ],
+    "protocols": [
+      "VLESS",
+      "VLESS-Reality",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "requires_sub_url": true,
+    "notes": "OpenWrt 软路由透明代理插件；若机场仅提供专属客户端且无订阅地址则无法直接用于 OpenClash。"
+  },
+  {
+    "client_id": "brand-exclusive",
+    "name": "品牌专属客户端（登录即用）",
+    "os": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS（视品牌签名情况）"
+    ],
+    "protocols": [
+      "由各品牌内置封装"
+    ],
+    "requires_sub_url": false,
+    "notes": "Firefly、微风网络、无忧链接、闪跃、灵猫网络、飞猫云、唯兔云、U1S1、光速云、Sogo云、星岛梦、二猫云、暮光加速、全球云、隐形人、大佬云等资料显示采用专属客户端，新手免配置但第三方分流与软路由兼容性受限。"
+  }
+]

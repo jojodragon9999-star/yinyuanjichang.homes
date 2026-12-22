@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="一元机场纸飞机标识">
+  <defs>
+    <linearGradient id="wingTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#235FEB"/>
+    </linearGradient>
+    <linearGradient id="wingDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#101E38"/>
+    </linearGradient>
+    <linearGradient id="wingLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EDF5FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="#EDF5FF"/>
+  <path d="M8 24.5L40 10L26.5 39L21.2 28.2L8 24.5Z" fill="url(#wingTop)"/>
+  <path d="M40 10L21.2 28.2L26.5 39L40 10Z" fill="url(#wingDark)"/>
+  <path d="M8 24.5L40 10L18.5 26.8L8 24.5Z" fill="url(#wingLight)" opacity="0.92"/>
+  <path d="M18.5 26.8L21.2 28.2L20.5 34.8L24.5 29.8" fill="#1D4ED8"/>
+  <path d="M6 36.5Q12 35.5 16.5 31.5" fill="none" stroke="#235FEB" stroke-width="1.6" stroke-dasharray="2.5 2.5" stroke-linecap="round"/>
+</svg>

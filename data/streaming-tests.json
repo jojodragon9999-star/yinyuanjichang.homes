@@ -1,0 +1,383 @@
+[
+  {
+    "brand_id": "kexinyun",
+    "brand_name": "可信云",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "firefly",
+    "brand_name": "Firefly",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "weifeng",
+    "brand_name": "微风网络",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "wuyou",
+    "brand_name": "无忧链接",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、YouTube、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "shanyue",
+    "brand_name": "闪跃",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "HBO"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、HBO，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "lingmao",
+    "brand_name": "灵猫网络",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、YouTube、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "kuajie",
+    "brand_name": "跨界云",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "feimao",
+    "brand_name": "飞猫云",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "weitu",
+    "brand_name": "唯兔云",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、YouTube、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "u1s1",
+    "brand_name": "U1S1",
+    "claimed_platforms": [
+      "Netflix",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "guangsu",
+    "brand_name": "光速云",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "YouTube"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、YouTube，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "sogoyun",
+    "brand_name": "Sogo云",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "xingdaomeng",
+    "brand_name": "星岛梦",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、YouTube、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "ermao",
+    "brand_name": "二猫云",
+    "claimed_platforms": [
+      "Netflix",
+      "YouTube"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、YouTube，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "yifan",
+    "brand_name": "一翻云",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "muguang",
+    "brand_name": "暮光加速",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "HBO",
+      "Hulu"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、HBO、Hulu，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "quanqiu",
+    "brand_name": "全球云",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "yinxingren",
+    "brand_name": "隐形人",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "HBO",
+      "Spotify"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、YouTube、HBO、Spotify，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "dalaoyun",
+    "brand_name": "大佬云",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "kuaili",
+    "brand_name": "快狸",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "liulian",
+    "brand_name": "榴莲云",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "shandianshu",
+    "brand_name": "闪电鼠",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+、TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "huanqiuti",
+    "brand_name": "环球梯",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "shenxing",
+    "brand_name": "神行",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "yunjiexian",
+    "brand_name": "云界线",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "yuzhou",
+    "brand_name": "宇宙云",
+    "claimed_platforms": [
+      "Netflix"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "feiv",
+    "brand_name": "飞V",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "tiziyun",
+    "brand_name": "梯子云",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "lingdong",
+    "brand_name": "灵动云",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "sujie",
+    "brand_name": "速界",
+    "claimed_platforms": [
+      "Netflix",
+      "Disney+"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 Netflix、Disney+，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "guangnianti",
+    "brand_name": "光年梯",
+    "claimed_platforms": [
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "langwang",
+    "brand_name": "浪网",
+    "claimed_platforms": [],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌原始资料未明确列出流媒体支持清单，以官网为准。",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "jilianyun",
+    "brand_name": "极连云",
+    "claimed_platforms": [
+      "TikTok"
+    ],
+    "independent_test_status": "pending_verification",
+    "test_records": [],
+    "note": "品牌资料提及支持 TikTok，尚未完成本站独立长周期播放测试，不承诺长期稳定解锁。",
+    "observed_at": "2026-12-21"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "event_id": "risk_firefly_client",
+    "brand_id": "firefly",
+    "brand_name": "Firefly",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "Firefly仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L46-L87"
+  },
+  {
+    "event_id": "risk_weifeng_client",
+    "brand_id": "weifeng",
+    "brand_name": "微风网络",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "微风网络仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L88-L128"
+  },
+  {
+    "event_id": "risk_wuyou_client",
+    "brand_id": "wuyou",
+    "brand_name": "无忧链接",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "无忧链接仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L129-L170"
+  },
+  {
+    "event_id": "risk_shanyue_client",
+    "brand_id": "shanyue",
+    "brand_name": "闪跃",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "闪跃仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端，下载登录即用；不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L171-L205"
+  },
+  {
+    "event_id": "risk_lingmao_client",
+    "brand_id": "lingmao",
+    "brand_name": "灵猫网络",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "灵猫网络仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端，下载登录即用；不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L206-L240"
+  },
+  {
+    "event_id": "risk_feimao_client",
+    "brand_id": "feimao",
+    "brand_name": "飞猫云",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "飞猫云仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端，下载App登录即用；不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L276-L310"
+  },
+  {
+    "event_id": "risk_weitu_client",
+    "brand_id": "weitu",
+    "brand_name": "唯兔云",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "唯兔云仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端；不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L311-L349"
+  },
+  {
+    "event_id": "risk_u1s1_client",
+    "brand_id": "u1s1",
+    "brand_name": "U1S1",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "U1S1仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端，下载登录即用；不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L350-L384"
+  },
+  {
+    "event_id": "risk_guangsu_refund",
+    "brand_id": "guangsu",
+    "brand_name": "光速云",
+    "category": "confirmed_policy",
+    "severity": "medium",
+    "title": "光速云资料明确标注不支持退款",
+    "detail": "特殊商品不支持退款（截图介绍）",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L385-L422"
+  },
+  {
+    "event_id": "risk_sogoyun_client",
+    "brand_id": "sogoyun",
+    "brand_name": "Sogo云",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "Sogo云仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "自研客户端；不提供订阅链接，第三方客户端兼容性受限",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L423-L461"
+  },
+  {
+    "event_id": "risk_xingdaomeng_client",
+    "brand_id": "xingdaomeng",
+    "brand_name": "星岛梦",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "星岛梦仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端；不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L462-L499"
+  },
+  {
+    "event_id": "risk_muguang_client",
+    "brand_id": "muguang",
+    "brand_name": "暮光加速",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "暮光加速仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端；截图称不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L570-L608"
+  },
+  {
+    "event_id": "risk_quanqiu_client",
+    "brand_id": "quanqiu",
+    "brand_name": "全球云",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "全球云仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "专属客户端；不需要配置订阅",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L609-L648"
+  },
+  {
+    "event_id": "risk_yinxingren_client",
+    "brand_id": "yinxingren",
+    "brand_name": "隐形人",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "隐形人仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "自带客户端；不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L649-L687"
+  },
+  {
+    "event_id": "risk_dalaoyun_client",
+    "brand_id": "dalaoyun",
+    "brand_name": "大佬云",
+    "category": "confirmed_policy",
+    "severity": "info",
+    "title": "大佬云仅提供专属客户端，不支持第三方订阅导入",
+    "detail": "自带客户端；不提供订阅链接",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L688-L720"
+  },
+  {
+    "event_id": "risk_dalaoyun_missing_plans",
+    "brand_id": "dalaoyun",
+    "brand_name": "大佬云",
+    "category": "missing_data",
+    "severity": "medium",
+    "title": "大佬云完整套餐表缺失",
+    "detail": "当前原始资料仅显示起步档约¥19.99/月（150GB/月），其余套餐价格及年付/一次性档位待官方卡片补证。",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L688-L720"
+  },
+  {
+    "event_id": "risk_shenxing_refund",
+    "brand_id": "shenxing",
+    "brand_name": "神行",
+    "category": "confirmed_policy",
+    "severity": "medium",
+    "title": "神行资料明确标注不支持退款",
+    "detail": "截图明确“不接受退款服务”",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L877-L921"
+  },
+  {
+    "event_id": "risk_jilianyun_refund",
+    "brand_id": "jilianyun",
+    "brand_name": "极连云",
+    "category": "confirmed_policy",
+    "severity": "medium",
+    "title": "极连云资料明确标注不支持退款",
+    "detail": "不接受退款",
+    "observed_at": "2026-12-21",
+    "source_location": "sources/博客站点介绍.txt#L1227-L1282"
+  }
+]

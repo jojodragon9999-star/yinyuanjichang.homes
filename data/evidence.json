@@ -1,0 +1,32 @@
+[
+  {
+    "source_id": "src_brands_txt_20261221",
+    "source_type": "project_brand_dossier",
+    "title": "项目最新品牌资料（博客站点介绍.txt）",
+    "file_path": "sources/博客站点介绍.txt",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "priority": 3,
+    "scope": "33家机场品牌基础资料、套餐表、优惠码、节点地区、注册链接与补充说明清单"
+  },
+  {
+    "source_id": "src_owner_override_20261221",
+    "source_type": "owner_correction",
+    "title": "站长明确更正：可信云基础版 Basic 现行价格确认为 ¥20/月",
+    "file_path": "USER_REQUEST Chapter 3",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "priority": 1,
+    "scope": "可信云 基础版 Basic（150GB/月）：现行价格确认 ¥20/月（150GB/月）"
+  },
+  {
+    "source_id": "src_affiliate_backup_20261220",
+    "source_type": "affiliate_link_backup",
+    "title": "推广链接比对清单（木马的站点.txt / 站点备用.txt）",
+    "file_path": "c:/Users/USER/Desktop/木马的站点.txt",
+    "observed_at": "2026-12-20",
+    "verified_at": "2026-12-21",
+    "priority": 4,
+    "scope": "用于交叉核对33家品牌邀请码与协议头，最终以2026-12-21最新《博客站点介绍.txt》完整HTTPS链接为准"
+  }
+]

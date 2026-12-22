@@ -1,0 +1,847 @@
+[
+  {
+    "brand_id": "kexinyun",
+    "brand_name": "可信云",
+    "summary": "60+ 节点（截图描述）",
+    "raw_text": "截图列出：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2；另有“60+节点”描述。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": 20
+      },
+      {
+        "region": "台湾",
+        "count": 5
+      },
+      {
+        "region": "日本",
+        "count": 10
+      },
+      {
+        "region": "新加坡",
+        "count": 10
+      },
+      {
+        "region": "美国",
+        "count": 10
+      },
+      {
+        "region": "马来西亚",
+        "count": 2
+      }
+    ],
+    "itemized_sum": 57,
+    "discrepancy_note": "已列出地区明细合计 57 个节点（香港20+台湾5+日本10+新加坡10+美国10+马来西亚2），官方概括标注为 60+ 节点，具体在线节点以客户端实时列表为准。",
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "muguang",
+    "brand_name": "暮光加速",
+    "summary": "未提供总数",
+    "raw_text": "截图未提供完整节点清单。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "weifeng",
+    "brand_name": "微风网络",
+    "summary": "未提供总数",
+    "raw_text": "香港、新加坡、日本、美国等；截图未给出节点数量。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "feimao",
+    "brand_name": "飞猫云",
+    "summary": "未提供总数",
+    "raw_text": "亚太及欧美热门地区；截图未给出具体地区和数量。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "dalaoyun",
+    "brand_name": "大佬云",
+    "summary": "未提供总数",
+    "raw_text": "香港、台湾、日本、韩国、美国、新加坡。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "韩国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "firefly",
+    "brand_name": "Firefly",
+    "summary": "未提供总数",
+    "raw_text": "香港、新加坡、日本、美国。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "wuyou",
+    "brand_name": "无忧链接",
+    "summary": "未提供总数",
+    "raw_text": "香港、新加坡、日本、美国；截图未提供数量。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "shanyue",
+    "brand_name": "闪跃",
+    "summary": "未提供总数",
+    "raw_text": "香港、日本、美国等热门地区。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "lingmao",
+    "brand_name": "灵猫网络",
+    "summary": "未提供总数",
+    "raw_text": "香港、台湾、日本、美国、新加坡等。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "kuajie",
+    "brand_name": "跨界云",
+    "summary": "未提供总数",
+    "raw_text": "。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "weitu",
+    "brand_name": "唯兔云",
+    "summary": "未提供总数",
+    "raw_text": "。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "u1s1",
+    "brand_name": "U1S1",
+    "summary": "未提供总数",
+    "raw_text": "。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "guangsu",
+    "brand_name": "光速云",
+    "summary": "未提供总数",
+    "raw_text": "香港、日本等；截图未列完整地区及数量。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "sogoyun",
+    "brand_name": "Sogo云",
+    "summary": "未提供总数",
+    "raw_text": "香港、台湾、日本、新加坡、美国、韩国等15个国家和地区（截图描述）。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "韩国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "xingdaomeng",
+    "brand_name": "星岛梦",
+    "summary": "未提供总数",
+    "raw_text": "香港、台湾、日本、美国、新加坡，并延伸至韩国及东南亚地区（截图描述）。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "韩国",
+        "count": null
+      },
+      {
+        "region": "东南亚",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "ermao",
+    "brand_name": "二猫云",
+    "summary": "未提供总数",
+    "raw_text": "香港、日本、美国；截图未显示新加坡节点。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "yifan",
+    "brand_name": "一翻云",
+    "summary": "未提供总数",
+    "raw_text": "香港、日本、美国、新加坡、台湾。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "quanqiu",
+    "brand_name": "全球云",
+    "summary": "未提供总数",
+    "raw_text": "截图称全球60多个节点；具体地区清单未完整显示。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "yinxingren",
+    "brand_name": "隐形人",
+    "summary": "未提供总数",
+    "raw_text": "香港、日本、美国、新加坡、台湾。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "kuaili",
+    "brand_name": "快狸",
+    "summary": "未提供总数",
+    "raw_text": "截图可辨认香港×20、台湾×10、日本×10、新加坡×10、美国×10等，完整列表以官网为准。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": 20
+      },
+      {
+        "region": "台湾",
+        "count": 10
+      },
+      {
+        "region": "日本",
+        "count": 10
+      },
+      {
+        "region": "新加坡",
+        "count": 10
+      },
+      {
+        "region": "美国",
+        "count": 10
+      }
+    ],
+    "itemized_sum": 60,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "liulian",
+    "brand_name": "榴莲云",
+    "summary": "未提供总数",
+    "raw_text": "香港、台湾、日本、新加坡、美国等（截图描述）；数量未明确。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "shandianshu",
+    "brand_name": "闪电鼠",
+    "summary": "未提供总数",
+    "raw_text": "香港、台湾、日本、新加坡、美国及欧洲等热门地区（截图描述）。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "欧洲",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "huanqiuti",
+    "brand_name": "环球梯",
+    "summary": "未提供总数",
+    "raw_text": "截图未完整显示。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "shenxing",
+    "brand_name": "神行",
+    "summary": "50+",
+    "raw_text": "香港×20、台湾×10、日本×10、新加坡×10，另有其他地区节点；截图显示节点总数50+。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": 20
+      },
+      {
+        "region": "台湾",
+        "count": 10
+      },
+      {
+        "region": "日本",
+        "count": 10
+      },
+      {
+        "region": "新加坡",
+        "count": 10
+      }
+    ],
+    "itemized_sum": 50,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "yunjiexian",
+    "brand_name": "云界线",
+    "summary": "未提供总数",
+    "raw_text": "截图可辨认香港、台湾、日本、新加坡、美国及欧洲等；具体节点数量未明确。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "欧洲",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "yuzhou",
+    "brand_name": "宇宙云",
+    "summary": "未提供总数",
+    "raw_text": "截图描述70+节点，覆盖地区未完整显示。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "feiv",
+    "brand_name": "飞V",
+    "summary": "未提供总数",
+    "raw_text": "截图未完整列出。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "tiziyun",
+    "brand_name": "梯子云",
+    "summary": "未提供总数",
+    "raw_text": "截图描述节点地区覆盖多个国家和地区；完整名单及数量未显示。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "lingdong",
+    "brand_name": "灵动云",
+    "summary": "未提供总数",
+    "raw_text": "香港、台湾、日本、新加坡、美国等（截图描述）。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "sujie",
+    "brand_name": "速界",
+    "summary": "未提供总数",
+    "raw_text": "截图未完整列出。",
+    "regions": [],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "guangnianti",
+    "brand_name": "光年梯",
+    "summary": "未提供总数",
+    "raw_text": "香港、台湾、日本、新加坡、马来西亚、美国等；截图未给出节点数量。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "马来西亚",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "langwang",
+    "brand_name": "浪网",
+    "summary": "未提供总数",
+    "raw_text": "截图提及香港、台湾、日本、新加坡、美国等，具体节点数量未明确。",
+    "regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "itemized_sum": null,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  },
+  {
+    "brand_id": "jilianyun",
+    "brand_name": "极连云",
+    "summary": "未提供总数",
+    "raw_text": "- 香港×20 - 台湾×10 - 日本×10 - 新加坡×10 - 马来西亚×10 - 美国×10 - 泰国×1 - 德国×1 - 法国×1 - 英国×1 - 土耳其×1 - 韩国×1",
+    "regions": [
+      {
+        "region": "香港",
+        "count": 20
+      },
+      {
+        "region": "台湾",
+        "count": 10
+      },
+      {
+        "region": "日本",
+        "count": 10
+      },
+      {
+        "region": "新加坡",
+        "count": 10
+      },
+      {
+        "region": "美国",
+        "count": 10
+      },
+      {
+        "region": "马来西亚",
+        "count": 10
+      },
+      {
+        "region": "韩国",
+        "count": 1
+      },
+      {
+        "region": "泰国",
+        "count": 1
+      },
+      {
+        "region": "德国",
+        "count": 1
+      },
+      {
+        "region": "法国",
+        "count": 1
+      },
+      {
+        "region": "英国",
+        "count": 1
+      },
+      {
+        "region": "土耳其",
+        "count": 1
+      }
+    ],
+    "itemized_sum": 76,
+    "discrepancy_note": null,
+    "source_type": "brand_screenshot_doc",
+    "observed_at": "2026-12-21"
+  }
+]

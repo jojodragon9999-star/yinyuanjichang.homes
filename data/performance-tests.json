@@ -1,0 +1,27 @@
+[
+  {
+    "test_id": "perf_hist_dalaoyun_20261209",
+    "brand_id": "dalaoyun",
+    "brand_name": "大佬云",
+    "evidence_class": "historical_screenshot_reference",
+    "test_date": "2026-12-09",
+    "region": "截图未注明",
+    "isp": "截图未注明",
+    "access_type": "未知",
+    "device": "未知",
+    "client_version": "未知",
+    "node_name": "原始品牌资料附图记录",
+    "node_region": "多地区",
+    "target": "品牌资料所载历史测速截图",
+    "sample_count": null,
+    "latency_ms": null,
+    "jitter_ms": null,
+    "packet_loss_pct": null,
+    "download_mbps": null,
+    "upload_mbps": null,
+    "error_count": null,
+    "method": "仅登记原始资料文字提及的2026-12-09历史测速截图线索，不作为本站独立实测结果。",
+    "raw_evidence": "sources/博客站点介绍.txt#L716",
+    "status": "historical_reference_only"
+  }
+]

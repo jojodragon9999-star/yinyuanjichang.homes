@@ -1,0 +1,2347 @@
+[
+  {
+    "brand_id": "kexinyun",
+    "slug": "kexinyun",
+    "name": "可信云",
+    "en_name": null,
+    "url": "/brands/kexinyun/",
+    "home_priority": 1,
+    "is_primary_partner": true,
+    "affiliate_url": "https://work.kosingaff.com/#/?code=rjPHiANt",
+    "line_type": "全 IEPL 专线（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "全节点 x1",
+    "speed_claim": "截图标注晚高峰不降速；单节点峰值最高 2.5Gbps（官方资料描述）",
+    "ip_type": "原生 IP（官方资料描述）",
+    "device_limit": "不限设备，多设备同时在线",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": "60+ 节点（截图描述）",
+    "node_regions_text": "截图列出：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2；另有“60+节点”描述。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": 20
+      },
+      {
+        "region": "台湾",
+        "count": 5
+      },
+      {
+        "region": "日本",
+        "count": 10
+      },
+      {
+        "region": "新加坡",
+        "count": 10
+      },
+      {
+        "region": "美国",
+        "count": 10
+      },
+      {
+        "region": "马来西亚",
+        "count": 2
+      }
+    ],
+    "node_discrepancy": "已列出地区明细合计 57 个节点（香港20+台湾5+日本10+新加坡10+美国10+马来西亚2），官方概括标注为 60+ 节点，具体在线节点以客户端实时列表为准。",
+    "coupon_code": "keyun888",
+    "coupon_summary": "优惠折扣及适用档位以官方结账页为准",
+    "selling_points": [
+      "全 IEPL 专线。",
+      "全节点 x1 倍率。",
+      "官方描述原生 IP。",
+      "多设备不限量同时在线。",
+      "60+节点覆盖。",
+      "官方标注单节点峰值最高2.5Gbps。",
+      "支持 Netflix、Disney+、ChatGPT、TikTok。"
+    ],
+    "plan_detail_notes": [
+      "- 年费小礼包：60GB/月；每30天自动刷新；全 IEPL；原生 IP；支持 Netflix、Disney+、ChatGPT、TikTok；不限设备。",
+      "- 基础版：150GB/月；每30天自动刷新；全 IEPL；单节点峰值最高2.5Gbps；多设备不限量同时在线。",
+      "- 标准版：300GB/月；每30天自动刷新；全 IEPL；单节点峰值最高2.5Gbps；多设备不限量同时在线。",
+      "- 专业版：600GB/月；每30天自动刷新；全 IEPL；单节点峰值最高2.5Gbps；多设备不限量同时在线。",
+      "- 旗舰版：1.2TB/月；每30天自动刷新；全 IEPL；单节点峰值最高2.5Gbps；多设备不限量同时在线。",
+      "- 轻量不限时包：截图显示50GB、一次性购买、永久有效；不参与活动。价格截图显示¥50，需以后台再次核实。"
+    ],
+    "verification_items": "协议类型、客户端清单、退款细则、轻量不限时包准确价格与剩余库存、节点实时数量及地区变化。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 20,
+    "min_yearly_price": 96,
+    "min_onetime_price": 50,
+    "offer_count": 6,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L4-L45",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 1
+  },
+  {
+    "brand_id": "muguang",
+    "slug": "muguang",
+    "name": "暮光加速",
+    "en_name": "Twilight",
+    "url": "/brands/muguang/",
+    "home_priority": 2,
+    "is_primary_partner": false,
+    "affiliate_url": "https://varnexa.twilightaff.com/#/?code=llbRhVlt",
+    "line_type": "BGP智能调度、专线级出口（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "以实测为准",
+    "ip_type": "标准节点 IP",
+    "device_limit": "支持多设备同时在线（截图描述）",
+    "client_support": "专属客户端；截图称不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图未提供完整节点清单。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": "mm88",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "BGP智能调度与专线级出口。",
+      "Windows、macOS、iOS、Android、Linux多平台（官方描述）。",
+      "多设备同时在线。",
+      "官方介绍7×24小时真人客服。",
+      "支持 Netflix、Disney+、HBO、Hulu 等（官方描述）。"
+    ],
+    "plan_detail_notes": [
+      "周期套餐覆盖120GB至1500GB/月；另有150GB、400GB、800GB一次性包，以及500GB/月独享定制节点。"
+    ],
+    "verification_items": "年付轻量版准确月流量、线路实际构成、协议、节点地区、倍率、设备并发上限、退款政策。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "HBO",
+      "Hulu"
+    ],
+    "claimed_ai": [],
+    "min_monthly_price": 20,
+    "min_yearly_price": 109,
+    "min_onetime_price": 219,
+    "offer_count": 9,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L570-L608",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 2
+  },
+  {
+    "brand_id": "weifeng",
+    "slug": "weifeng",
+    "name": "微风网络",
+    "en_name": "Breeze",
+    "url": "/brands/weifeng/",
+    "home_priority": 3,
+    "is_primary_partner": false,
+    "affiliate_url": "https://edp01.breezenetaff.com/#/?code=bjcyp1nF",
+    "line_type": "IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "protocol_raw": "VLESS",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "以实测为准",
+    "ip_type": "多地原生 IP 节点（官方资料描述）",
+    "device_limit": "专属客户端使用；并发数量",
+    "client_support": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、新加坡、日本、美国等；截图未给出节点数量。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "weifengse",
+    "coupon_summary": "9折",
+    "selling_points": [
+      "IEPL 专线与 VLESS 协议。",
+      "面向入门及轻度用户的套餐定位。",
+      "支持 Netflix、Disney+、ChatGPT、Claude 等（官方描述）。",
+      "官方介绍客服7×24小时在线。",
+      "提供永久有效流量包。"
+    ],
+    "plan_detail_notes": [
+      "- 清风：年付¥137，每月100GB。",
+      "- 乘风：月付¥27，每月200GB。",
+      "- 破风：月付¥57，每月500GB。",
+      "- 御风：月付¥127，每月1200GB。",
+      "- 信风不限时：一次性¥200，270GB。",
+      "- 长风不限时：一次性¥370，570GB。"
+    ],
+    "verification_items": "倍率、设备数量限制、速度限制、退款政策、各套餐刷新规则、节点数量。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+"
+    ],
+    "claimed_ai": [
+      "ChatGPT",
+      "Claude"
+    ],
+    "min_monthly_price": 27,
+    "min_yearly_price": 137,
+    "min_onetime_price": 200,
+    "offer_count": 6,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L88-L128",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 3
+  },
+  {
+    "brand_id": "feimao",
+    "slug": "feimao",
+    "name": "飞猫云",
+    "en_name": null,
+    "url": "/brands/feimao/",
+    "home_priority": 4,
+    "is_primary_partner": false,
+    "affiliate_url": "https://flycat1.flycatvipaff.cc/#/?code=V6XVfgUf",
+    "line_type": "为专线；品牌介绍侧重专属客户端",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "以实测为准",
+    "ip_type": "标准节点 IP",
+    "device_limit": "以套餐说明为准",
+    "client_support": "专属客户端，下载App登录即用；不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "亚太及欧美热门地区；截图未给出具体地区和数量。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": "flycatess",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "专属客户端登录使用，降低新手配置门槛。",
+      "套餐覆盖轻量到高流量。",
+      "可作为日常使用或备用方案（截图介绍定位）。"
+    ],
+    "plan_detail_notes": [
+      "年付档50GB/月；月付档依次150GB、300GB、600GB、1000GB；另有一次性1000GB流量包及500GB/月定制档。"
+    ],
+    "verification_items": "线路类型、协议、倍率、速度、IP类型、节点地区与数量、设备限制、退款政策、永久流量包使用规则。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 25,
+    "min_yearly_price": 84,
+    "min_onetime_price": 680,
+    "offer_count": 7,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L276-L310",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 4
+  },
+  {
+    "brand_id": "dalaoyun",
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "en_name": null,
+    "url": "/brands/dalaoyun/",
+    "home_priority": 5,
+    "is_primary_partner": false,
+    "affiliate_url": "https://a01vipaff.dalaoyunaff.com/#/?code=idILmFfa",
+    "line_type": "IEPL专线直连",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "官方承诺全节点1倍率",
+    "speed_claim": "官方承诺晚高峰不限速",
+    "ip_type": "官方称原生IP",
+    "device_limit": "官方描述不限设备数量",
+    "client_support": "自带客户端；不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": "支付宝（截图介绍）",
+    "node_scale_raw": null,
+    "node_regions_text": "香港、台湾、日本、韩国、美国、新加坡。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "韩国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "dly88",
+    "coupon_summary": "7折",
+    "selling_points": [
+      "IEPL专线直连。",
+      "智能优选路由。",
+      "官方承诺全节点1倍率、晚高峰不限速。",
+      "官方称节点为原生IP。",
+      "不限设备数量。",
+      "支持 Netflix、Disney+、TikTok、ChatGPT（截图介绍）。"
+    ],
+    "plan_detail_notes": [
+      "- 起步档：约¥19.99/月，150GB/月（截图介绍）。",
+      "- 其余套餐：本轮截图未完整提供，待补充官方套餐卡片。"
+    ],
+    "verification_items": "完整套餐表、协议、客户端系统、退款政策、节点数量及实时状态。截图中含2026年12月9日测速数据，属于截图所载历史测试，不作为本数据库当前实测结论。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 19.99,
+    "min_yearly_price": null,
+    "min_onetime_price": null,
+    "offer_count": 1,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L688-L720",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 5
+  },
+  {
+    "brand_id": "firefly",
+    "slug": "firefly",
+    "name": "Firefly",
+    "en_name": "Firefly",
+    "url": "/brands/firefly/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://vip02.fireflyaff.com/#/?code=C0n61tH0",
+    "line_type": "IPLC 专线",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "官方描述全节点不限速",
+    "ip_type": "原生 IP（官方资料描述）",
+    "device_limit": "不限客户端及设备数量",
+    "client_support": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、新加坡、日本、美国。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "firefly",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "IPLC 专线接入，主打低延迟与稳定性。",
+      "官方描述全节点不限速。",
+      "原生 IP 节点。",
+      "支持 Netflix、Disney+ 等流媒体。",
+      "专属客户端登录使用。",
+      "官方介绍海外技术团队维护，客服7×24小时在线。"
+    ],
+    "plan_detail_notes": [
+      "- 年付版：每月60GB，年付¥96。",
+      "- Lite：每月150GB，月付¥25。",
+      "- Plus：每月300GB，月付¥45。",
+      "- Blaze：每月600GB，月付¥85。",
+      "- Nova：每月1000GB，月付¥150。",
+      "- 不限时：一次性¥100，100GB，不按月刷新。"
+    ],
+    "verification_items": "协议、节点具体数量、倍率、退款政策、各套餐流量刷新日、客户端具体系统版本。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+"
+    ],
+    "claimed_ai": [],
+    "min_monthly_price": 25,
+    "min_yearly_price": 96,
+    "min_onetime_price": 100,
+    "offer_count": 6,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L46-L87",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 6
+  },
+  {
+    "brand_id": "wuyou",
+    "slug": "wuyou",
+    "name": "无忧链接",
+    "en_name": null,
+    "url": "/brands/wuyou/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://wep01.worryfreeaff.com/#/?code=vKWEkO9a",
+    "line_type": "需核实是否为专线或中转",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "官方描述全线节点无倍率",
+    "speed_claim": "官方描述不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "官方描述不限设备数量",
+    "client_support": "专属客户端，下载登录即用；截图称不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、新加坡、日本、美国；截图未提供数量。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "wuyou666",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "面向轻度用户及跨境电商场景。",
+      "官方介绍支持 TikTok 跨区直连。",
+      "官方描述全线节点无倍率、不限速、不限设备。",
+      "专属客户端降低配置门槛。",
+      "支持 Netflix、Disney+、YouTube 等（官方描述）。"
+    ],
+    "plan_detail_notes": [
+      "- MINI链接：年付¥79，每月40GB。",
+      "- 舒心链接：月付¥19，每月100GB。",
+      "- 省心链接：月付¥33，每月200GB。",
+      "- 随心链接：月付500GB，截图价格识别不清，待复核。",
+      "- 忘忧链接：月付1000GB，截图价格识别不清，待复核。",
+      "- 永久不限时包：100GB¥108、300GB¥298，一次性购买。"
+    ],
+    "verification_items": "线路类型、协议、两档月付套餐的准确价格、节点数量、IP类型、退款政策、客户端平台。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "TikTok"
+    ],
+    "claimed_ai": [],
+    "min_monthly_price": 19,
+    "min_yearly_price": 79,
+    "min_onetime_price": 108,
+    "offer_count": 7,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L129-L170",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 7
+  },
+  {
+    "brand_id": "shanyue",
+    "slug": "shanyue",
+    "name": "闪跃",
+    "en_name": "FlashLeap",
+    "url": "/brands/shanyue/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://vip02.flashleapaff.com/#/?code=W6Um323D",
+    "line_type": "纯 IPLC 专线",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "官方描述晚高峰稳定、全节点不限速",
+    "ip_type": "原生 IP（官方资料描述）",
+    "device_limit": "专属客户端使用；具体并发数量",
+    "client_support": "专属客户端，下载登录即用；不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、日本、美国等热门地区。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "shanyue",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "纯 IPLC 专线。",
+      "官方强调骨干网接入及晚高峰稳定。",
+      "原生 IP（官方描述）。",
+      "官方介绍支持 Netflix、Disney+、HBO。",
+      "支持 ChatGPT、Claude、Gemini 等AI工具。"
+    ],
+    "plan_detail_notes": [
+      "各档按表格所列周期提供月度流量；年付版60GB/月，月付档依次150GB、300GB、600GB、1000GB。"
+    ],
+    "verification_items": "各套餐完整官方名称、倍率、设备数量、节点数量、退款规则、客户端系统支持。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "HBO"
+    ],
+    "claimed_ai": [
+      "ChatGPT",
+      "Claude",
+      "Gemini"
+    ],
+    "min_monthly_price": 24,
+    "min_yearly_price": 96,
+    "min_onetime_price": null,
+    "offer_count": 5,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L171-L205",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 8
+  },
+  {
+    "brand_id": "lingmao",
+    "slug": "lingmao",
+    "name": "灵猫网络",
+    "en_name": null,
+    "url": "/brands/lingmao/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://vip02.civetaff.com/#/?code=DvsXt8dj",
+    "line_type": "中转优化线路（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "官方描述1倍",
+    "speed_claim": "官方描述不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "官方描述不限设备",
+    "client_support": "专属客户端，下载登录即用；不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、台湾、日本、美国、新加坡等。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "lingmao",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "中转优化线路。",
+      "官方描述1倍流量、不限速、不限设备。",
+      "支持 Netflix、Disney+、YouTube、ChatGPT、TikTok（官方描述）。",
+      "专属客户端，无需自行导入订阅。"
+    ],
+    "plan_detail_notes": [
+      "以上套餐分别按年付、季付或月付提供表列月度流量；截图未显示详细重置规则。"
+    ],
+    "verification_items": "具体中转架构、协议、套餐刷新日、节点数量、退款政策、流媒体实际解锁情况。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 25,
+    "min_yearly_price": 85,
+    "min_onetime_price": null,
+    "offer_count": 6,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L206-L240",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 9
+  },
+  {
+    "brand_id": "kuajie",
+    "slug": "kuajie",
+    "name": "跨界云",
+    "en_name": null,
+    "url": "/brands/kuajie/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://vip02.kuajieaff.com/#/?code=2o1dZMVg",
+    "line_type": "专线网络（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "主打低延迟、高速连接（官方描述）",
+    "ip_type": "标准节点 IP",
+    "device_limit": "以套餐说明为准",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": "微信、支付宝（截图描述）",
+    "node_scale_raw": null,
+    "node_regions_text": "。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": "kuajie",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "多档流量选择。",
+      "支持月付、季付、年付（官方描述）。",
+      "专线网络，主打低延迟与高速连接。",
+      "支持微信、支付宝付款。"
+    ],
+    "plan_detail_notes": [
+      "套餐覆盖60GB/月年付小包至1.5TB/月高流量档；支持月付、季付、年付的描述，具体季付档位截图未列明。"
+    ],
+    "verification_items": "线路具体类型、节点地区及数量、协议、客户端、设备限制、季付价格、退款政策。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 20,
+    "min_yearly_price": 96,
+    "min_onetime_price": null,
+    "offer_count": 5,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L241-L275",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 10
+  },
+  {
+    "brand_id": "weitu",
+    "slug": "weitu",
+    "name": "唯兔云",
+    "en_name": "V2云",
+    "url": "/brands/weitu/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://fast.v2yunvipaff.com/#/?code=WK64VcLQ",
+    "line_type": "IPLC 专线",
+    "protocols": [
+      "Trojan"
+    ],
+    "protocol_raw": "Trojan",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "官方描述1倍",
+    "speed_claim": "官方描述不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "官方描述不限设备连接",
+    "client_support": "专属客户端；不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": "rabbit",
+    "coupon_summary": "9折",
+    "selling_points": [
+      "IPLC 专线、Trojan 协议。",
+      "官方描述1倍流量、不限速、不限设备。",
+      "支持 ChatGPT、Gemini、Claude、Netflix、Disney+、YouTube Premium、TikTok（官方描述）。",
+      "海外技术团队与多人客服支持。"
+    ],
+    "plan_detail_notes": [
+      "截图列出两档年付、五档月付及三档一次性流量包。一次性包为独立流量商品，非月度订阅。"
+    ],
+    "verification_items": "节点地区与数量、IP类型、协议配置细节、设备并发具体规则、退款政策、各一次性包是否有重置机制。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT",
+      "Claude",
+      "Gemini"
+    ],
+    "min_monthly_price": 14.9,
+    "min_yearly_price": 79.9,
+    "min_onetime_price": 100,
+    "offer_count": 10,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L311-L349",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 11
+  },
+  {
+    "brand_id": "u1s1",
+    "slug": "u1s1",
+    "name": "U1S1",
+    "en_name": "U1S1",
+    "url": "/brands/u1s1/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://pkdj7.vipaff.cc/#/?code=CdGJZMU4",
+    "line_type": "IPLC 专线",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "官方宣传2000Mbps带宽、晚高峰不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "官方描述不限设备同时连接",
+    "client_support": "专属客户端，下载登录即用；不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": "U1S1",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "2025年起运营（截图介绍）。",
+      "IPLC 专线。",
+      "官方宣传2000Mbps高速带宽及晚高峰不限速。",
+      "不限设备同时连接。",
+      "支持 Netflix、TikTok、ChatGPT 等（官方描述）。"
+    ],
+    "plan_detail_notes": [
+      "年付小包60GB/月；月付档依次120GB、300GB、700GB、1500GB。"
+    ],
+    "verification_items": "节点地区及数量、IP类型、协议、退款政策、客户端平台、运营时间及售后表现。",
+    "claimed_streaming": [
+      "Netflix",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 20,
+    "min_yearly_price": 96,
+    "min_onetime_price": null,
+    "offer_count": 5,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L350-L384",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 12
+  },
+  {
+    "brand_id": "guangsu",
+    "slug": "guangsu",
+    "name": "光速云",
+    "en_name": "LightSpeed",
+    "url": "/brands/guangsu/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://mdlky.gsyaff.com/#/?code=V1gaNiqM",
+    "line_type": "IPLC 专线 + 隧道中转",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "以实测为准",
+    "ip_type": "标准节点 IP",
+    "device_limit": "以套餐说明为准",
+    "client_support": "专属客户端（品牌资料卡）",
+    "client_mode": "exclusive_primary",
+    "refund_policy": "特殊商品不支持退款（截图介绍）",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、日本等；截图未列完整地区及数量。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "changchae9",
+    "coupon_summary": "9折",
+    "selling_points": [
+      "IPLC 专线与隧道中转结合。",
+      "截图称香港、日本节点表现较好。",
+      "支持 Netflix、Disney+、YouTube 等（官方/资料描述）。",
+      "多档流量及定制套餐。"
+    ],
+    "plan_detail_notes": [
+      "年付轻量版59GB/月；月付四档138GB、220GB、450GB、900GB；另有1000GB一次性包及500GB/月定制档。"
+    ],
+    "verification_items": "协议、倍率、速度、节点完整分布、ChatGPT/Gemini各节点支持情况、设备限制、退款细则。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "YouTube"
+    ],
+    "claimed_ai": [],
+    "min_monthly_price": 23,
+    "min_yearly_price": 99,
+    "min_onetime_price": 680,
+    "offer_count": 7,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L385-L422",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 13
+  },
+  {
+    "brand_id": "sogoyun",
+    "slug": "sogoyun",
+    "name": "Sogo云",
+    "en_name": "Sogo",
+    "url": "/brands/sogoyun/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://wzjc.sogoyunaff.cc/#/?code=Je7ERkqH",
+    "line_type": "IEPL 专线，三网 BGP 优化",
+    "protocols": [
+      "VLESS"
+    ],
+    "protocol_raw": "VLESS",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "官方描述不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "官方描述不限设备",
+    "client_support": "自研客户端；不提供订阅链接，第三方客户端兼容性受限",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、台湾、日本、新加坡、美国、韩国等15个国家和地区（截图描述）。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "韩国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": "9折",
+    "selling_points": [
+      "IEPL 专线接入与三网BGP优化。",
+      "VLESS协议。",
+      "官方描述不限速、不限设备。",
+      "自研客户端支持 Windows、macOS、iOS、Android 与主流软路由。",
+      "海外团队运营（截图介绍）。"
+    ],
+    "plan_detail_notes": [
+      "提供60GB/月年付小包、150–1100GB/月周期套餐及120GB–1TB一次性流量包。"
+    ],
+    "verification_items": "具体15个国家和地区名单、节点数量、套餐高阶档准确流量、退款政策、第三方客户端支持边界。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 25,
+    "min_yearly_price": 98,
+    "min_onetime_price": 120,
+    "offer_count": 9,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L423-L461",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 14
+  },
+  {
+    "brand_id": "xingdaomeng",
+    "slug": "xingdaomeng",
+    "name": "星岛梦",
+    "en_name": "StarDream",
+    "url": "/brands/xingdaomeng/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://kfccbb.xingdaomeng.com/#/?code=u9hlehtH",
+    "line_type": "IEPL 专线",
+    "protocols": [
+      "Trojan"
+    ],
+    "protocol_raw": "Trojan",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "官方描述1倍",
+    "speed_claim": "以实测为准",
+    "ip_type": "标准节点 IP",
+    "device_limit": "官方描述不限设备",
+    "client_support": "专属客户端；不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、台湾、日本、美国、新加坡，并延伸至韩国及东南亚地区（截图描述）。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "韩国",
+        "count": null
+      },
+      {
+        "region": "东南亚",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "nmw88s",
+    "coupon_summary": "9折",
+    "selling_points": [
+      "IEPL专线、Trojan协议。",
+      "1倍流量、不限设备（官方描述）。",
+      "支持 Netflix、Disney+、YouTube Premium。",
+      "支持 ChatGPT、Gemini及TikTok跨区使用（官方描述）。",
+      "海外技术团队与多人客服（截图介绍）。"
+    ],
+    "plan_detail_notes": [
+      "周期套餐覆盖60GB/月年付小包至1TB/月旗舰档；另提供100GB、300GB、1TB永久流量包。"
+    ],
+    "verification_items": "节点数量、设备并发规则、退款政策、一次性包重置规则、各地区实际解锁情况。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT",
+      "Gemini"
+    ],
+    "min_monthly_price": 25,
+    "min_yearly_price": 96,
+    "min_onetime_price": 100,
+    "offer_count": 8,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L462-L499",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 15
+  },
+  {
+    "brand_id": "ermao",
+    "slug": "ermao",
+    "name": "二猫云",
+    "en_name": null,
+    "url": "/brands/ermao/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://waaa.2maoyunaff.cc/#/?code=BJUrjOwg",
+    "line_type": "IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "protocol_raw": "VLESS",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "以实测为准",
+    "ip_type": "标准节点 IP",
+    "device_limit": "官方描述不限设备连接数",
+    "client_support": "独家定制客户端（截图介绍）",
+    "client_mode": "exclusive_primary",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、日本、美国；截图未显示新加坡节点。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "IEPL专线与VLESS协议。",
+      "不限设备连接数（官方描述）。",
+      "独家定制客户端。",
+      "支持 Netflix、YouTube、ChatGPT 等日常服务（官方描述）。",
+      "套餐包含一次性流量包。"
+    ],
+    "plan_detail_notes": [
+      "- 不限时套餐：100GB一次性流量。",
+      "- 年付小包：60GB/月。",
+      "- ARES：月付¥20，130GB/月。",
+      "- AGTH：月付¥40，230GB/月。"
+    ],
+    "verification_items": "节点数量、IP类型、倍率、速度、退款政策、一次性流量有效期和重置规则。",
+    "claimed_streaming": [
+      "Netflix",
+      "YouTube"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 20,
+    "min_yearly_price": 89,
+    "min_onetime_price": 99,
+    "offer_count": 4,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L500-L534",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 16
+  },
+  {
+    "brand_id": "yifan",
+    "slug": "yifan",
+    "name": "一翻云",
+    "en_name": "1fly",
+    "url": "/brands/yifan/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://wzjc.1flyunaff.cc/#/?code=5MAi5dms",
+    "line_type": "IEPL 物理专线",
+    "protocols": [
+      "VLESS-Reality",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "protocol_raw": "Hysteria 2、VLESS-Reality、Shadowsocks",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "官方描述单节点2Gbps",
+    "ip_type": "原生住宅 IP（官方资料描述）",
+    "device_limit": "官方描述不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、日本、美国、新加坡、台湾。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "1FLYYUN",
+    "coupon_summary": "9折",
+    "selling_points": [
+      "IEPL物理专线。",
+      "原生住宅IP（官方描述）。",
+      "Hysteria 2、VLESS-Reality、Shadowsocks三种协议。",
+      "官方称晚高峰0丢包、单节点2Gbps。",
+      "不限速、不限设备。"
+    ],
+    "plan_detail_notes": [
+      "年付小包每月60GB；月付档依次150GB、350GB、600GB及约1.2TB。截图介绍另提及永久不过期的一次性流量包，但本轮可辨认价格表未完整显示对应档位，待补证。"
+    ],
+    "verification_items": "倍率、节点数量、一次性流量包价格与流量、客户端兼容情况、退款政策、0丢包与带宽声明的测试依据。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 20,
+    "min_yearly_price": 98,
+    "min_onetime_price": null,
+    "offer_count": 5,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L535-L569",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 17
+  },
+  {
+    "brand_id": "quanqiu",
+    "slug": "quanqiu",
+    "name": "全球云",
+    "en_name": null,
+    "url": "/brands/quanqiu/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://sswdh.gcvipaff.com/#/?code=cB4xdWBt",
+    "line_type": "IPLC/IEPL专线中转（截图描述）",
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "protocol_raw": "Trojan、Shadowsocks",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "官方资料提及2Gbps+带宽资源",
+    "ip_type": "标准节点 IP",
+    "device_limit": "专属客户端登录使用",
+    "client_support": "专属客户端；不需要配置订阅",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图称全球60多个节点；具体地区清单未完整显示。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": "988",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "Trojan与Shadowsocks双协议。",
+      "IPLC/IEPL专线中转。",
+      "60+节点（官方描述）。",
+      "2Gbps+带宽资源（官方描述）。",
+      "专属客户端登录使用。",
+      "支持 Netflix、Disney+、TikTok、ChatGPT（官方描述）。"
+    ],
+    "plan_detail_notes": [
+      "周期套餐覆盖59GB/月年付至1500GB/月；一次性流量包为100GB、400GB、800GB；另有500GB/月私人专线节点。"
+    ],
+    "verification_items": "节点完整分布、协议在不同客户端的支持方式、倍率、设备限制、退款政策、各流量包有效期与重置规则。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 20,
+    "min_yearly_price": 99,
+    "min_onetime_price": 100,
+    "offer_count": 9,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L609-L648",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 18
+  },
+  {
+    "brand_id": "yinxingren",
+    "slug": "yinxingren",
+    "name": "隐形人",
+    "en_name": null,
+    "url": "/brands/yinxingren/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://varnexa.invisibleaff.com/#/?code=FB8Iexpc",
+    "line_type": "企业级 IPLC 专线直连",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "官方称晚高峰稳定、支持4K/8K流媒体",
+    "ip_type": "标准节点 IP",
+    "device_limit": "设备数量以套餐为准（截图介绍）",
+    "client_support": "自带客户端；不提供订阅链接",
+    "client_mode": "exclusive_only",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、日本、美国、新加坡、台湾。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "moonse",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "企业级IPLC专线直连。",
+      "官方描述晚高峰稳定。",
+      "支持 Netflix、Disney+、YouTube、HBO Max、Spotify、ChatGPT（官方描述）。",
+      "自带客户端，不提供订阅链接。",
+      "多档周期与一次性流量包。"
+    ],
+    "plan_detail_notes": [
+      "提供80GB/月年付小包、144GB至1.6TB/月周期档、500GB/月定制档及160GB、420GB、1TB一次性流量包。"
+    ],
+    "verification_items": "节点数量、协议、原生IP情况、各套餐设备限制、退款政策、各平台实际解锁情况。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "YouTube",
+      "HBO",
+      "Spotify"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 24,
+    "min_yearly_price": 109,
+    "min_onetime_price": 229,
+    "offer_count": 9,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L649-L687",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 19
+  },
+  {
+    "brand_id": "kuaili",
+    "slug": "kuaili",
+    "name": "快狸",
+    "en_name": "KuaiLi",
+    "url": "/brands/kuaili/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://work.kuailicloud.cc/#/?code=C0PFl2nJ",
+    "line_type": "全 IEPL 专线（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "全节点x1",
+    "speed_claim": "截图标注晚高峰不降速；单节点最高2.5Gbps（官方描述）",
+    "ip_type": "原生IP（官方描述）",
+    "device_limit": "不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图可辨认香港×20、台湾×10、日本×10、新加坡×10、美国×10等，完整列表以官网为准。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": 20
+      },
+      {
+        "region": "台湾",
+        "count": 10
+      },
+      {
+        "region": "日本",
+        "count": 10
+      },
+      {
+        "region": "新加坡",
+        "count": 10
+      },
+      {
+        "region": "美国",
+        "count": 10
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "全 IEPL 专线。",
+      "全节点x1、晚高峰不降速（截图描述）。",
+      "单节点最高2.5Gbps（官方描述）。",
+      "支持 Netflix、Disney+、ChatGPT、TikTok（截图描述）。",
+      "多设备同时在线。"
+    ],
+    "plan_detail_notes": [
+      "- 月狸月付小套餐：月付¥15，截图显示66GB/月。",
+      "- 小狸基础版：月付¥22，150GB/月。",
+      "- 灵狸标准版：月付¥35，300GB/月。",
+      "- 天狸顶配版：月付¥130，1000GB/月。",
+      "- 狸王永久不限时：一次性¥99，100GB，不自动重置。",
+      "- 森狸年付小套餐：一次性支付¥120，获得一年服务，每30天自动刷新66GB/月。"
+    ],
+    "verification_items": "部分截图对月狸流量显示66GB，需核对后台是否为60GB或66GB；各档季付/半年付/年付折扣、退款政策、协议及节点完整数量。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 15,
+    "min_yearly_price": 120,
+    "min_onetime_price": 99,
+    "offer_count": 6,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L721-L759",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 20
+  },
+  {
+    "brand_id": "liulian",
+    "slug": "liulian",
+    "name": "榴莲云",
+    "en_name": null,
+    "url": "/brands/liulian/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://a01vipaff.liulianyunaff.com/#/?code=n0zjGxBM",
+    "line_type": "全 IPLC 专线（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "全节点x1",
+    "speed_claim": "官方描述晚高峰不降速，单节点峰值最高2.5Gbps",
+    "ip_type": "原生IP（截图描述）",
+    "device_limit": "不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、台湾、日本、新加坡、美国等（截图描述）；数量未明确。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "全 IPLC 专线。",
+      "全节点x1倍率。",
+      "原生IP（截图描述）。",
+      "单节点峰值最高2.5Gbps（官方描述）。",
+      "支持 Netflix、Disney+、ChatGPT、TikTok（截图描述）。",
+      "提供一次性流量包。"
+    ],
+    "plan_detail_notes": [
+      "- 金桔小包：年付¥96，每月60GB。",
+      "- 小榴莲：月付¥24，每月140GB。",
+      "- 好榴莲：月付¥40，每月260GB。",
+      "- 猫山王：月付¥60，每月420GB。",
+      "- 大流量档：截图显示约1000GB/月、月付¥100，具体卡片名称需复核。",
+      "- 一次性包：100GB¥99、500GB¥498，长期有效、用完为止。"
+    ],
+    "verification_items": "大流量档确切名称与流量、节点数量、协议、退款政策、一次性包是否支持重置、设备限制的准确口径。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 24,
+    "min_yearly_price": 96,
+    "min_onetime_price": 99,
+    "offer_count": 7,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L760-L800",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 21
+  },
+  {
+    "brand_id": "shandianshu",
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "en_name": null,
+    "url": "/brands/shandianshu/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://a01vipaff.shandianshuaff.com/#/?code=w4SiAP9N",
+    "line_type": "IEPL专线直连（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "全节点x1",
+    "speed_claim": "截图描述智能优选路由、单节点最高2.5Gbps；不限速",
+    "ip_type": "原生IP（截图描述）",
+    "device_limit": "不限设备，同时在线",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、台湾、日本、新加坡、美国及欧洲等热门地区（截图描述）。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "欧洲",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "IEPL专线直连。",
+      "全节点x1。",
+      "智能优选路由。",
+      "原生IP，支持 Netflix、Disney+、ChatGPT、TikTok（截图描述）。",
+      "7×24小时真人客服（截图描述）。",
+      "提供一次性流量包。"
+    ],
+    "plan_detail_notes": [
+      "- 年付小包：60GB/月，年付¥96。",
+      "- 性价比包：100GB/月，月付¥19.88。",
+      "- 基础包：150GB/月，月付¥24.88。",
+      "- 进阶包：250GB/月，月付¥38.88。",
+      "- 尊享包：500GB/月，月付¥68.88。",
+      "- 一次性包：截图显示200GB¥198、500GB¥468；永久有效，用完为止（截图描述）。"
+    ],
+    "verification_items": "年付包优惠、季付/半年付/年付价格、节点数量、协议、退款政策、一次性包重置规则。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+",
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 19.88,
+    "min_yearly_price": 96,
+    "min_onetime_price": 198,
+    "offer_count": 7,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L801-L841",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 22
+  },
+  {
+    "brand_id": "huanqiuti",
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "en_name": null,
+    "url": "/brands/huanqiuti/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://a01vipaff.huanqiutiaff.com/#/?code=y6dhTRFx",
+    "line_type": "常规优化线路",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "以实测为准",
+    "ip_type": "标准节点 IP",
+    "device_limit": "部分套餐截图描述支持多设备并发，具体以套餐说明为准",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图未完整显示。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "套餐按学生、轻享、畅游、进阶、尊享及高阶需求分层。",
+      "提供一次性流量包。",
+      "多档流量选择，覆盖日常与高用量场景。"
+    ],
+    "plan_detail_notes": [
+      "周期套餐覆盖60GB/月年付至1200GB/月；一次性包截图可辨认约80GB、400GB、650GB，具体小包流量需复核。"
+    ],
+    "verification_items": "线路类型、协议、节点地区及数量、倍率、速度、设备限制、退款政策、一次性包准确流量与有效期。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 19,
+    "min_yearly_price": 96,
+    "min_onetime_price": 86,
+    "offer_count": 9,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L842-L876",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 23
+  },
+  {
+    "brand_id": "shenxing",
+    "slug": "shenxing",
+    "name": "神行",
+    "en_name": null,
+    "url": "/brands/shenxing/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://a01vipaff.shenxingaff.com/#/?code=sb7gf05b",
+    "line_type": "BGP三网优化（截图描述）",
+    "protocols": [
+      "VLESS"
+    ],
+    "protocol_raw": "VLESS（截图描述）",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "全节点x1",
+    "speed_claim": "官方描述晚高峰不降速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "不限设备连接数",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "截图明确“不接受退款服务”",
+    "payment_methods": null,
+    "node_scale_raw": "50+",
+    "node_regions_text": "香港×20、台湾×10、日本×10、新加坡×10，另有其他地区节点；截图显示节点总数50+。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": 20
+      },
+      {
+        "region": "台湾",
+        "count": 10
+      },
+      {
+        "region": "日本",
+        "count": 10
+      },
+      {
+        "region": "新加坡",
+        "count": 10
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "yjx888",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "BGP三网优化与VLESS协议。",
+      "全节点x1倍率。",
+      "不限设备连接数。",
+      "官方描述晚高峰不降速。",
+      "多档月付及永久流量包。",
+      "截图列出不接受退款。"
+    ],
+    "plan_detail_notes": [
+      "- 性价比包：100GB/月，月付¥19.88；季付¥53.88、半年付¥101.88、年付¥190.88（截图列出的折扣价）。",
+      "- 基础包：150GB/月，月付¥24.88；季付¥67.88、半年付¥126.88、年付¥238.88。",
+      "- 进阶包：300GB/月，月付¥38.88；季付¥104.88、半年付¥198.88、年付¥373.88。",
+      "- 尊享包：666GB/月，月付¥68.88；季付¥185.88、半年付¥351.88、年付¥661.88。",
+      "- 顶配包：月付¥99，流量截图OCR不清。",
+      "- 年付小包：60GB/月，年付¥96。",
+      "- 不限时包：截图列出100GB、约333GB、约555GB等一次性档位，具体售价需回查完整卡片。"
+    ],
+    "verification_items": "顶配包准确流量、不限时套餐各档价格、其他节点地区与数量、协议具体配置、客户端支持、手动重置规则。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 19.88,
+    "min_yearly_price": 96,
+    "min_onetime_price": null,
+    "offer_count": 19,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L877-L921",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 24
+  },
+  {
+    "brand_id": "yunjiexian",
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "en_name": null,
+    "url": "/brands/yunjiexian/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://a01vipaff.yunjiexianaff.com/#/?code=VhWwFlMr",
+    "line_type": "BGP+IEPL高速专线（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "全节点x1（截图描述）",
+    "speed_claim": "截图描述不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "不限设备（截图卡片）",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图可辨认香港、台湾、日本、新加坡、美国及欧洲等；具体节点数量未明确。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "欧洲",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": "yjx888",
+    "coupon_summary": "8折",
+    "selling_points": [
+      "BGP+IEPL高速专线。",
+      "全节点x1倍率。",
+      "不限设备、不限速（截图描述）。",
+      "多档一次性流量包。",
+      "私人定制专线服务。"
+    ],
+    "plan_detail_notes": [
+      "截图展示年付、月付与一次性流量包。部分卡片价格和流量在截图中存在裁切，特别是38.88元档与68.88元档，需以后台复核。"
+    ],
+    "verification_items": "套餐档位名称、38.88元档准确流量、节点数量、协议、IP类型、退款政策、一次性包有效期和重置机制。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 19.88,
+    "min_yearly_price": 96,
+    "min_onetime_price": 48.88,
+    "offer_count": 11,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L922-L962",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 25
+  },
+  {
+    "brand_id": "yuzhou",
+    "slug": "yuzhou",
+    "name": "宇宙云",
+    "en_name": "YuZhou",
+    "url": "/brands/yuzhou/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://wzjc.yuzoucloud.cc/#/?code=50k7pq4E",
+    "line_type": "常规优化线路",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": null,
+    "traffic_multiplier_raw": "以官网为准",
+    "speed_claim": "截图标注不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "截图标注不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图描述70+节点，覆盖地区未完整显示。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "多档月付与不限时套餐。",
+      "70+节点（截图描述）。",
+      "支持 Netflix、ChatGPT（截图描述）。",
+      "家宽定制节点，需联系官方确认线路与地区。"
+    ],
+    "plan_detail_notes": [
+      "- 星云年付小包：60GB/月，年付¥96。",
+      "- 行星基础版：160GB/月，月付¥25。",
+      "- 恒星标准版：300GB/月，月付¥50。",
+      "- 轮椅专业版：700GB/月，月付¥100。",
+      "- 旗舰版：截图价格¥200/月，流量截图出现1500GB/月，需复核。",
+      "- 不限时包：120GB¥110、240GB¥220，一次性购买。",
+      "- 家宽定制：¥600，需联系客服确认节点与线路部署。"
+    ],
+    "verification_items": "旗舰版准确流量、线路类型、协议、节点地区与数量、IP类型、设备限制具体条款、退款政策、家宽套餐实际部署规格。",
+    "claimed_streaming": [
+      "Netflix"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 25,
+    "min_yearly_price": 96,
+    "min_onetime_price": 110,
+    "offer_count": 8,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L963-L1003",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 26
+  },
+  {
+    "brand_id": "feiv",
+    "slug": "feiv",
+    "name": "飞V",
+    "en_name": "FlyV",
+    "url": "/brands/feiv/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://varnexa.flyvaff.com/#/?code=4WuFiDyC",
+    "line_type": "常规优化线路",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "截图标注全节点x1",
+    "speed_claim": "截图标注不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "截图标注不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图未完整列出。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "多档周期流量方案。",
+      "永久有效一次性流量包。",
+      "原创IP独享黄金专线（套餐名称描述）。",
+      "适配日常、办公及高流量需求（套餐介绍）。"
+    ],
+    "plan_detail_notes": [
+      "提供年付小包、150GB至1.8TB月付档，以及130GB、380GB、600GB永久流量包；另有500GB/月原创IP独享专线。"
+    ],
+    "verification_items": "线路类型、协议、节点地区及数量、倍率和速度的官方定义、永久包有效期及重置政策、退款政策、原创IP独享的具体交付范围。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 25,
+    "min_yearly_price": 99,
+    "min_onetime_price": 189,
+    "offer_count": 9,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L1004-L1039",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 27
+  },
+  {
+    "brand_id": "tiziyun",
+    "slug": "tiziyun",
+    "name": "梯子云",
+    "en_name": "LadderCloud",
+    "url": "/brands/tiziyun/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://varnexa.ladderaff.com/#/?code=YbZWtcH5",
+    "line_type": "IEPL专线（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "截图标注全节点x1",
+    "speed_claim": "截图标注不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图描述节点地区覆盖多个国家和地区；完整名单及数量未显示。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "IEPL专线。",
+      "全节点x1倍率。",
+      "不限设备、不限速（截图描述）。",
+      "永久有效买断流量包。",
+      "商业级大流量及私人定制专线。"
+    ],
+    "plan_detail_notes": [
+      "周期档覆盖60GB/月年付、125GB、350GB、750GB及1.6TB月付；另有120GB、350GB、700GB一次性流量包及500GB/月私人定制线路。"
+    ],
+    "verification_items": "节点地区数量、协议、IP类型、退款政策、一次性包重置规则、私人线路的独享范围及额外费用。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 25,
+    "min_yearly_price": 89,
+    "min_onetime_price": 169,
+    "offer_count": 9,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L1040-L1076",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 28
+  },
+  {
+    "brand_id": "lingdong",
+    "slug": "lingdong",
+    "name": "灵动云",
+    "en_name": null,
+    "url": "/brands/lingdong/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://varnexa.lingdongaff.com/#/?code=F7UxEXaY",
+    "line_type": "IEPL优化线路（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "截图描述1倍",
+    "speed_claim": "截图标注不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、台湾、日本、新加坡、美国等（截图描述）。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "IEPL优化线路。",
+      "全节点1倍倍率。",
+      "不限速、不限设备（截图描述）。",
+      "一次性永久流量包。",
+      "提供私人定制专线。"
+    ],
+    "plan_detail_notes": [
+      "周期套餐覆盖70GB/月年付、100GB至1.5TB月付；一次性包150GB、400GB、800GB；另有500GB/月私人定制专线。"
+    ],
+    "verification_items": "套餐名“凌霄/凌雷”需核对、年付流量重置规则、节点数量、协议、IP类型、退款政策、永久包重置方式。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 20,
+    "min_yearly_price": 99,
+    "min_onetime_price": 199,
+    "offer_count": 9,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L1077-L1113",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 29
+  },
+  {
+    "brand_id": "sujie",
+    "slug": "sujie",
+    "name": "速界",
+    "en_name": "SuJie",
+    "url": "/brands/sujie/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://work.speedworldaff.cc/#/?code=4LSDv7Qw",
+    "line_type": "全 IPLC 专线（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "全节点x1",
+    "speed_claim": "官方标注不限速、单节点最高2.5Gbps",
+    "ip_type": "标准节点 IP",
+    "device_limit": "不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图未完整列出。",
+    "node_regions": [],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "全 IPLC 专线。",
+      "全节点x1倍率。",
+      "单节点最高2.5Gbps（官方描述）。",
+      "晚高峰不降速（官方描述）。",
+      "支持 Netflix、Disney+、ChatGPT 等（截图描述）。"
+    ],
+    "plan_detail_notes": [
+      "- 单月试用：50GB/月，月付¥15。",
+      "- 限时年付：70GB/月，年付¥90。",
+      "- 极速版：130GB/月，月付¥25。",
+      "- 超速版：260GB/月，月付¥50。",
+      "- 光速版：550GB/月，月付¥99。",
+      "- 跃迁版：1TB/月，月付¥200。",
+      "- 截图说明周期档支持月付、季付、半年付、年付选项，实际折扣金额未完整显示。"
+    ],
+    "verification_items": "各档季付/半年付/年付折扣价、节点地区及数量、协议、IP类型、设备并发细则、退款政策。",
+    "claimed_streaming": [
+      "Netflix",
+      "Disney+"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 15,
+    "min_yearly_price": 90,
+    "min_onetime_price": null,
+    "offer_count": 6,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L1114-L1153",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 30
+  },
+  {
+    "brand_id": "guangnianti",
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "en_name": null,
+    "url": "/brands/guangnianti/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://ggmq.gntaff.com/#/?code=PGWKvyWl",
+    "line_type": "全程IPLC专线（截图描述）",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "全节点x1",
+    "speed_claim": "截图标注晚高峰不限速，单节点最高2.5Gbps",
+    "ip_type": "原生IP（截图描述）",
+    "device_limit": "不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "香港、台湾、日本、新加坡、马来西亚、美国等；截图未给出节点数量。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      },
+      {
+        "region": "马来西亚",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "全程IPLC专线。",
+      "全节点x1倍率。",
+      "原生IP（截图描述）。",
+      "官方标注单节点最高2.5Gbps。",
+      "支持 ChatGPT、TikTok（截图描述）。",
+      "提供一次性流量包与私人专线。"
+    ],
+    "plan_detail_notes": [
+      "月付档110GB、220GB、450GB、900GB；年付档50GB/月；一次性包200GB¥89；另有500GB/月私人专线。"
+    ],
+    "verification_items": "节点具体数量、协议、退款政策、一次性包有效期及重置规则、年付套餐流量刷新规则。",
+    "claimed_streaming": [
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 18,
+    "min_yearly_price": 89,
+    "min_onetime_price": 89,
+    "offer_count": 7,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L1154-L1189",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 31
+  },
+  {
+    "brand_id": "langwang",
+    "slug": "langwang",
+    "name": "浪网",
+    "en_name": "WaveNet",
+    "url": "/brands/langwang/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://varnexa.wavenetaff.com/#/?code=wd3PC2Dd",
+    "line_type": "截图描述BGP多线路智能调度+专线级出口",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "截图描述全节点x1",
+    "speed_claim": "截图描述不限速",
+    "ip_type": "标准节点 IP",
+    "device_limit": "不限设备",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "以官网条款为准",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "截图提及香港、台湾、日本、新加坡、美国等，具体节点数量未明确。",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": null
+      },
+      {
+        "region": "台湾",
+        "count": null
+      },
+      {
+        "region": "日本",
+        "count": null
+      },
+      {
+        "region": "新加坡",
+        "count": null
+      },
+      {
+        "region": "美国",
+        "count": null
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "BGP多线路智能调度与专线级出口（截图描述）。",
+      "全节点x1倍率。",
+      "不限速、不限设备（截图描述）。",
+      "多档周期套餐与一次性流量包。",
+      "支持AI、流媒体等使用场景（截图介绍）。"
+    ],
+    "plan_detail_notes": [
+      "周期套餐覆盖80GB/月年付至2TB/月；一次性流量包覆盖180GB、450GB、900GB；另有500GB/月定制线路。"
+    ],
+    "verification_items": "线路构成、协议、节点数量、IP类型、退款政策、一次性包有效期、定制线路的独享与部署范围。",
+    "claimed_streaming": [],
+    "claimed_ai": [],
+    "min_monthly_price": 30,
+    "min_yearly_price": 119,
+    "min_onetime_price": 239,
+    "offer_count": 9,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L1190-L1226",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 32
+  },
+  {
+    "brand_id": "jilianyun",
+    "slug": "jilianyun",
+    "name": "极连云",
+    "en_name": null,
+    "url": "/brands/jilianyun/",
+    "home_priority": null,
+    "is_primary_partner": false,
+    "affiliate_url": "https://kdjhao.jlyvipaff.com/#/?code=CujGkODF",
+    "line_type": "IPLC专线",
+    "protocols": [],
+    "protocol_raw": "以官方客户端为准",
+    "traffic_multiplier": 1,
+    "traffic_multiplier_raw": "全部节点1倍",
+    "speed_claim": "官方标注不限速",
+    "ip_type": "原生IP（官方资料描述）",
+    "device_limit": "不限同时使用客户端数量",
+    "client_support": "以官方说明为准",
+    "client_mode": "unverified",
+    "refund_policy": "不接受退款",
+    "payment_methods": null,
+    "node_scale_raw": null,
+    "node_regions_text": "- 香港×20 - 台湾×10 - 日本×10 - 新加坡×10 - 马来西亚×10 - 美国×10 - 泰国×1 - 德国×1 - 法国×1 - 英国×1 - 土耳其×1 - 韩国×1",
+    "node_regions": [
+      {
+        "region": "香港",
+        "count": 20
+      },
+      {
+        "region": "台湾",
+        "count": 10
+      },
+      {
+        "region": "日本",
+        "count": 10
+      },
+      {
+        "region": "新加坡",
+        "count": 10
+      },
+      {
+        "region": "美国",
+        "count": 10
+      },
+      {
+        "region": "马来西亚",
+        "count": 10
+      },
+      {
+        "region": "韩国",
+        "count": 1
+      },
+      {
+        "region": "泰国",
+        "count": 1
+      },
+      {
+        "region": "德国",
+        "count": 1
+      },
+      {
+        "region": "法国",
+        "count": 1
+      },
+      {
+        "region": "英国",
+        "count": 1
+      },
+      {
+        "region": "土耳其",
+        "count": 1
+      }
+    ],
+    "node_discrepancy": null,
+    "coupon_code": null,
+    "coupon_summary": null,
+    "selling_points": [
+      "全IPLC专线。",
+      "官方标注单节点最高2.5Gbps。",
+      "全部节点1倍倍率。",
+      "原生IP（官方资料描述）。",
+      "多地区节点覆盖。",
+      "支持ChatGPT、TikTok。",
+      "支持多设备同时在线。",
+      "提供永久有效流量包。",
+      "提供企业级独享定制线路。",
+      "支持流量手动重置。"
+    ],
+    "plan_detail_notes": [
+      "- 限时年付套餐体验：¥96/年，60GB/月，每30天自动更新；全IPLC；单节点最高2.5Gbps（官方资料）；支持ChatGPT、TikTok；不限同时使用客户端数量。",
+      "- 基础套餐：¥18/月，100GB/月；全IPLC；原生IP（官方描述）；支持ChatGPT、TikTok；不限同时使用客户端数量；每30天自动更新。",
+      "- 进阶套餐：¥32/月，200GB/月；优化带宽调度、晚高峰低拥塞（官方描述）；全IPLC；单节点最高2.5Gbps；不限设备。",
+      "- 旗舰套餐：¥61/月，500GB/月；全IPLC；带宽更高；支持ChatGPT、TikTok；不限设备。",
+      "- 尊享套餐：¥122/月，1TB/月；全IPLC；官方标注最高2.5Gbps；原生IP（官方描述）；不限设备。",
+      "- 不限时套餐（限量）：¥168，200GB，一次性购买，不自动重置；支持手动重置，重置费用为原价90%，即¥151.20。",
+      "- 不限时套餐：¥399，600GB，一次性购买，不自动重置；支持手动重置，重置费用为原价90%，即¥359.10。",
+      "- 企业定制套餐：¥680/月，500GB/月；专属定制节点、独立公网IP、独立带宽资源、专人维护；支持香港、日本、美国、新加坡等地区；提供一对一技术支持。"
+    ],
+    "verification_items": "官方官网及注册入口、客户端支持情况、实际流媒体解锁情况、退款条款的完整原文、不限时套餐其他使用限制、协议类型、节点地区及数量是否实时有效。",
+    "claimed_streaming": [
+      "TikTok"
+    ],
+    "claimed_ai": [
+      "ChatGPT"
+    ],
+    "min_monthly_price": 18,
+    "min_yearly_price": 96,
+    "min_onetime_price": 168,
+    "offer_count": 8,
+    "source_id": "src_brands_txt_20261221",
+    "source_location": "sources/博客站点介绍.txt#L1227-L1282",
+    "observed_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "display_rank": 33
+  }
+]

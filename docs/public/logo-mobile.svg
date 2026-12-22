@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" width="180" height="40" role="img" aria-label="一元机场">
+  <rect x="0" y="2" width="36" height="36" rx="9" fill="#EDF5FF"/>
+  <path d="M6 20.5L30 9.5L20 31.5L16 23.4L6 20.5Z" fill="#235FEB"/>
+  <path d="M30 9.5L16 23.4L20 31.5L30 9.5Z" fill="#101E38"/>
+  <path d="M6 20.5L30 9.5L14 22.3L6 20.5Z" fill="#FFFFFF" opacity="0.9"/>
+  <text x="46" y="26.5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#101E38" letter-spacing="1">一元机场</text>
+</svg>
